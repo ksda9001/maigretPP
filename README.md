@@ -1,4 +1,10 @@
-# Maigret
+# maigretPP · Maigret mirror/fork
+
+> **Repository context.** This repository retains the [upstream Maigret documentation](https://github.com/soxoj/maigret), its MIT license and original attribution. The source tree uses the upstream `maigret` package and Poetry manifest; this is not a claim that its upstream PyPI builds or services are independently maintained here.
+>
+> **Responsible use.** Account matches are leads, not proof of identity or ownership. Only review your own accounts or cases where there is an appropriate legal basis and clear authorization; minimize collection, respect site rules and do not bypass access controls or contact, expose or profile uninvolved people. Avoid sending sensitive data to third-party services. Use synthetic accounts or local fixtures when testing.
+>
+> **Repository map:** [`pyproject.toml`](pyproject.toml) describes Python 3.10+ and dependencies; [`maigret/`](maigret/) is the package; [`docs/source/development.rst`](docs/source/development.rst) contains upstream development notes; [`LICENSE`](LICENSE) preserves the original MIT copyright. The upstream feature, usage and reference guide follows below.
 
 <div align="center">
   <div>
