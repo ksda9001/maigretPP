@@ -1,4 +1,10 @@
-# Maigret
+# maigretPP · Maigret 镜像/分支
+
+> **仓库说明：** 本仓库保留 [Maigret 上游项目](https://github.com/soxoj/maigret) 的原文档、MIT 许可和署名。源码仍采用上游 `maigret` 包和 Poetry 配置，不能据此认为本仓库另行维护上游 PyPI 包或第三方服务。
+>
+> **负责任地使用：** 账号匹配只是线索，不是身份或所有权证据。请限于本人账户或具有明确授权和合法依据的调查，最小化信息收集，遵守站点规则，不绕过访问限制，不联系、曝光或分析无关人员。不要将敏感信息传给第三方服务；测试应使用虚拟账户或本地样例。
+>
+> **源码索引：** [`pyproject.toml`](pyproject.toml) 声明 Python 3.10+ 及包依赖；[`maigret/`](maigret/) 为核心包；[`docs/source/development.rst`](docs/source/development.rst) 为上游开发文档；[`LICENSE`](LICENSE) 保留原 MIT 版权声明。以下继续保留上游功能、使用与参考文档。
 
 <div align="center">
   <div>
